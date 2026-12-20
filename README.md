@@ -2,6 +2,10 @@
 
 Ứng dụng gây quỹ theo [đề bài Crowdfunding](https://speedrunethereum.com/challenge/crowdfunding). Mỗi ví có số dư đóng góp riêng. Hợp đồng nhận ETH qua contribute() hoặc khi chuyển ETH trực tiếp.
 
+## Ethereum Sepolia (11155111)
+
+[CrowdFund](https://sepolia.etherscan.io/address/0x2c0e51dcb2a5c2dbbaa5f10f99f0e506b1ef1e39#code) · [FundingRecipient](https://sepolia.etherscan.io/address/0xf0f35dfc823f41da27526ca26833aaebf1caea5c#code)
+
 ## Chạy trên máy
 
 Cài Node.js và Yarn. Chạy `yarn install` tại thư mục gốc, dùng `chains.hardhat` trong `packages/nextjs/scaffold.config.ts`, sau đó mở ba terminal riêng.
