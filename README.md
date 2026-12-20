@@ -1,3 +1,26 @@
+# SpeedRunEthereum 01 · Crowdfunding
+
+Ứng dụng gây quỹ theo [đề bài Crowdfunding](https://speedrunethereum.com/challenge/crowdfunding). Mỗi ví có số dư đóng góp riêng. Hợp đồng nhận ETH qua contribute() hoặc khi chuyển ETH trực tiếp.
+
+## Chạy trên máy
+
+Cài Node.js và Yarn. Chạy `yarn install` tại thư mục gốc, dùng `chains.hardhat` trong `packages/nextjs/scaffold.config.ts`, sau đó mở ba terminal riêng.
+
+1. Chạy `yarn chain` nếu chưa có mạng Hardhat ở cổng 8545.
+2. Chạy `yarn deploy` và `yarn test`.
+3. Chạy `yarn start`, mở trang /crowdfund và nhận ETH thử nghiệm từ Faucet.
+
+## Thử hai kết quả
+
+Trên Hardhat, mỗi chiến dịch kéo dài 30 giây từ khi triển khai. Chạy `yarn deploy --reset` trên máy để tạo chiến dịch mới trước mỗi lượt. Trên Ethereum Sepolia, thời hạn là 2 giờ. Mục tiêu là 1 ETH thử nghiệm.
+
+- Góp 0,5 ETH, đợi hết hạn, nhấn Execute rồi Withdraw. Số dư đã góp của ví trở về 0.
+- Góp hai lần 0,5 ETH trước khi hết hạn. Nhấn Execute khi hết hạn và kiểm tra FundingRecipient nhận 1 ETH.
+
+Mã nguồn [CrowdFund.sol](packages/hardhat/contracts/CrowdFund.sol) và [FundingRecipient.sol](packages/hardhat/contracts/FundingRecipient.sol). Hợp đồng nhận do bài tập cung cấp chỉ dùng để minh họa trên mạng thử nghiệm.
+
+---
+
 # 🏗 Scaffold-ETH 2
 
 <h4 align="center">
